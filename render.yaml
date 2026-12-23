@@ -1,0 +1,7 @@
+# Render Blueprint: deploy Michael Jimoh's portfolio as a static site.
+services:
+  - type: web
+    name: michael-portfolio
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
